@@ -1,0 +1,19 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <link rel="stylesheet" href="{% static 'css/style.css' %}>
+    <meta charset="UTF-8">
+    <title>Product</title>
+</head>
+<body>
+<a href="{% url 'my_home' %}">home</a>
+<a href="{% url 'my_about' %}">about</a>
+<a href="{% url 'my_contact' %}">contact</a>
+<a href="{% url 'my_services' %}">services</a>
+<a href="{% url 'my_product' %}">product</a>
+<h2>This is the product page</h2>
+<p>tu2eup3;otrg3ryiyuejfvhcigufek2egdvdfve grg</p>
+<img src={% static 'images/conference2.jpg' %} alt="balcony">
+</body>
+</html>
